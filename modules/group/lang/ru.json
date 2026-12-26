@@ -1,0 +1,55 @@
+{
+  "help.summary": "Именованные группы существ (пачки врагов, группы игроков).",
+
+  "help.create.summary": "Создать группу (с составом или пустую).",
+  "help.create.examples": [
+    "group create goblin_pack 5*goblin --name \"Гоблины-разведчики\"",
+    "group create main player1 player2 npc_luck",
+    "group create skels 3*skeleton"
+  ],
+  "help.create.arg.id": "id группы.",
+  "help.create.arg.refs": "Ссылки на существ: id или N*id (например 5*goblin).",
+  "help.create.arg.name": "Отображаемое имя.",
+  "help.create.arg.desc": "Описание.",
+  "help.create.arg.force": "Перезаписать существующую группу.",
+
+  "help.add.summary": "Добавить участника в группу.",
+  "help.add.examples": [
+    "group add goblin_pack wolf --count 2",
+    "group add main player3"
+  ],
+  "help.add.arg.id": "id группы.",
+  "help.add.arg.ref": "Ссылка: id или N*id.",
+  "help.add.arg.count": "Сколько добавить (по умолчанию — из ref).",
+
+  "help.remove.summary": "Убрать участника из группы.",
+  "help.remove.examples": [
+    "group remove goblin_pack wolf",
+    "group remove goblin_pack goblin --count 2"
+  ],
+  "help.remove.arg.id": "id группы.",
+  "help.remove.arg.ref": "Ссылка: id.",
+  "help.remove.arg.count": "Сколько убрать (по умолчанию — все копии).",
+
+  "help.delete.summary": "Удалить группу. Требует --confirm.",
+  "help.delete.examples": ["group delete goblin_pack --confirm"],
+  "help.delete.arg.id": "id группы.",
+  "help.delete.arg.confirm": "Подтверждение.",
+
+  "help.duplicate.summary": "Создать копию группы.",
+  "help.duplicate.examples": [
+    "group duplicate main main_with_pet",
+    "group duplicate main main_summoned --name \"С призывом\""
+  ],
+  "help.duplicate.arg.id": "id исходной группы.",
+  "help.duplicate.arg.new_id": "id новой группы.",
+  "help.duplicate.arg.name": "Новое имя (по умолчанию — из исходной).",
+  "help.duplicate.arg.force": "Перезаписать, если уже существует.",
+
+  "help.list.summary": "Список групп.",
+  "help.list.examples": ["group list"],
+
+  "help.show.summary": "Показать состав группы.",
+  "help.show.examples": ["group show goblin_pack"],
+  "help.show.arg.id": "id группы."
+}
