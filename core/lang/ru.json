@@ -1,0 +1,45 @@
+{
+  "help.render.module_header": "Модуль '{name}' — {summary}",
+  "help.render.actions_title": "Действия:",
+  "help.render.no_description": "(описание отсутствует)",
+  "help.render.action_no_summary": "(нет описания)",
+  "help.render.more_action": "Подробнее:  help {module} <действие>",
+  "help.render.example_action": "Пример:     help {module} {action}",
+  "help.render.subactions_title": "Поддействия:",
+  "help.render.more_subaction": "Подробнее по поддействию:  help {module} {action} <поддействие>",
+  "help.render.params_title": "Параметры:",
+  "help.render.no_params": "Параметров нет.",
+  "help.render.examples_title": "Примеры:",
+  "help.render.arg_required": "обязателен",
+  "help.render.arg_default": "по умолчанию: {value}",
+  "help.render.subactions_line": "поддействия: {names}",
+
+  "help.global.aliases": "Алиасы:",
+  "help.global.alias_default": "(без аргументов → {default})",
+  "help.global.core_commands": "Core commands:",
+  "help.global.modules": "Modules:",
+  "help.global.more": "Подробнее:  help <module> [<action> [<subaction>]]",
+  "help.global.help.summary": "Показать эту справку или справку по модулю",
+  "help.global.version.summary": "Версии core и модулей",
+  "help.global.test.summary": "Запустить тесты",
+  "help.global.seed.summary": "Установить seed RNG сессии",
+
+  "error.prefix": "Ошибка",
+  "error.hint": "Подсказка",
+
+  "dispatch.unknown_module": "Неизвестный модуль '{name}'. Попробуйте 'help'.",
+  "dispatch.unknown_action": "Неизвестное действие '{action}' в модуле '{module}'. Попробуйте 'help {module}'.",
+  "dispatch.unknown_subaction": "У действия '{module} {action}' нет поддействия '{subaction}'. Попробуйте 'help {module} {action}'.",
+  "dispatch.help_unknown_module": "Неизвестный модуль '{name}'. Попробуйте 'help'.",
+  "dispatch.help_unknown_action": "У действия '{module} {action}' нет справки.",
+  "dispatch.parse_error": "Ошибка разбора строки: {error}",
+  "dispatch.internal_error": "Внутренняя ошибка: {error}",
+
+  "seed.usage": "Использование: seed <N>",
+  "seed.not_int": "seed: ожидается число, получено '{value}'",
+  "seed.set": "Seed установлен: {seed}",
+
+  "test.no_tests": "Тесты не найдены (нет пакета tests/).",
+
+  "main.repl_greeting": "DM Assistant. 'help' — список команд и модулей, 'exit' — выход."
+}

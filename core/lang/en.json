@@ -1,0 +1,45 @@
+{
+  "help.render.module_header": "Module '{name}' — {summary}",
+  "help.render.actions_title": "Actions:",
+  "help.render.no_description": "(no description)",
+  "help.render.action_no_summary": "(no description)",
+  "help.render.more_action": "Details:  help {module} <action>",
+  "help.render.example_action": "Example:  help {module} {action}",
+  "help.render.subactions_title": "Subactions:",
+  "help.render.more_subaction": "Details on subaction:  help {module} {action} <subaction>",
+  "help.render.params_title": "Parameters:",
+  "help.render.no_params": "No parameters.",
+  "help.render.examples_title": "Examples:",
+  "help.render.arg_required": "required",
+  "help.render.arg_default": "default: {value}",
+  "help.render.subactions_line": "subactions: {names}",
+
+  "help.global.aliases": "Aliases:",
+  "help.global.alias_default": "(no arguments → {default})",
+  "help.global.core_commands": "Core commands:",
+  "help.global.modules": "Modules:",
+  "help.global.more": "Details:  help <module> [<action> [<subaction>]]",
+  "help.global.help.summary": "Show this help or help for a module",
+  "help.global.version.summary": "Core and module versions",
+  "help.global.test.summary": "Run tests",
+  "help.global.seed.summary": "Set session RNG seed",
+
+  "error.prefix": "Error",
+  "error.hint": "Hint",
+
+  "dispatch.unknown_module": "Unknown module '{name}'. Try 'help'.",
+  "dispatch.unknown_action": "Unknown action '{action}' in module '{module}'. Try 'help {module}'.",
+  "dispatch.unknown_subaction": "Action '{module} {action}' has no subaction '{subaction}'. Try 'help {module} {action}'.",
+  "dispatch.help_unknown_module": "Unknown module '{name}'. Try 'help'.",
+  "dispatch.help_unknown_action": "Action '{module} {action}' has no help.",
+  "dispatch.parse_error": "Parse error: {error}",
+  "dispatch.internal_error": "Internal error: {error}",
+
+  "seed.usage": "Usage: seed <N>",
+  "seed.not_int": "seed: expected a number, got '{value}'",
+  "seed.set": "Seed set: {seed}",
+
+  "test.no_tests": "No tests found (no tests/ package).",
+
+  "main.repl_greeting": "DM Assistant. 'help' — list of commands and modules, 'exit' — quit."
+}
