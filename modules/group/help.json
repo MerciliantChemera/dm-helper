@@ -1,0 +1,56 @@
+{
+  "actions": [
+    {
+      "name": "create",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "refs", "flag": "", "type": "str"},
+        {"name": "name", "flag": "--name", "type": "str"},
+        {"name": "desc", "flag": "--desc", "type": "str"},
+        {"name": "force", "flag": "--force", "type": "bool"}
+      ]
+    },
+    {
+      "name": "add",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "ref", "flag": "", "type": "str", "required": true},
+        {"name": "count", "flag": "--count", "type": "int"}
+      ]
+    },
+    {
+      "name": "remove",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "ref", "flag": "", "type": "str", "required": true},
+        {"name": "count", "flag": "--count", "type": "int"}
+      ]
+    },
+    {
+      "name": "delete",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "confirm", "flag": "--confirm", "type": "bool"}
+      ]
+    },
+    {
+      "name": "duplicate",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "new_id", "flag": "", "type": "str", "required": true},
+        {"name": "name", "flag": "--name", "type": "str"},
+        {"name": "force", "flag": "--force", "type": "bool"}
+      ]
+    },
+    {
+      "name": "list",
+      "args": []
+    },
+    {
+      "name": "show",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true}
+      ]
+    }
+  ]
+}
