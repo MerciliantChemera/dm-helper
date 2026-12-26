@@ -1,0 +1,47 @@
+{
+  "help.summary": "Dice rolls: expressions, checks, saves, tables.",
+
+  "help.roll.summary": "Roll by expression (NdM, khN, klN, adv/dis, reroll, parens).",
+  "help.roll.examples": [
+    "dice roll 4d8 + d12adv - 3",
+    "dice roll d20 --adv --mod 5",
+    "dice roll 4d6kh3",
+    "dice roll d20 --seed 42"
+  ],
+  "help.roll.arg.expression": "Expression: '4d8+d12adv-3', 'd20', '4d6kh3', '4d6reroll1', '(2d6+3)*2'.",
+  "help.roll.arg.adv": "Advantage (only for 'd20').",
+  "help.roll.arg.dis": "Disadvantage (only for 'd20').",
+  "help.roll.arg.mod": "Result modifier.",
+  "help.roll.arg.seed": "One-shot seed (does not affect session RNG).",
+
+  "help.check.summary": "Ability check against DC (d20 + modifier).",
+  "help.check.examples": [
+    "dice check 15 --mod 5",
+    "dice check 12 --adv --mod 3"
+  ],
+  "help.check.arg.dc": "Difficulty class.",
+  "help.check.arg.adv": "Advantage.",
+  "help.check.arg.dis": "Disadvantage.",
+  "help.check.arg.mod": "Skill modifier.",
+  "help.check.arg.seed": "One-shot seed.",
+
+  "help.save.summary": "Saving throw against DC.",
+  "help.save.examples": [
+    "dice save 14 --mod 2",
+    "dice save 16 --dis"
+  ],
+  "help.save.arg.dc": "Difficulty class.",
+  "help.save.arg.adv": "Advantage.",
+  "help.save.arg.dis": "Disadvantage.",
+  "help.save.arg.mod": "Save modifier.",
+  "help.save.arg.seed": "One-shot seed.",
+
+  "help.table.summary": "Roll on a user table in data/tables/<name>.json.",
+  "help.table.examples": [
+    "dice table",
+    "dice table loot_forest",
+    "dice table loot_forest --seed 42"
+  ],
+  "help.table.arg.name": "Table name. Without it — list tables.",
+  "help.table.arg.seed": "One-shot seed."
+}

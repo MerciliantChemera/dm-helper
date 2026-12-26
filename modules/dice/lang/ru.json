@@ -1,0 +1,47 @@
+{
+  "help.summary": "Броски кубиков: нотации, проверки, спасброски, таблицы.",
+
+  "help.roll.summary": "Бросок по нотации (NdM, khN, klN, adv/dis, reroll, скобки).",
+  "help.roll.examples": [
+    "dice roll 4d8 + d12adv - 3",
+    "dice roll d20 --adv --mod 5",
+    "dice roll 4d6kh3",
+    "dice roll d20 --seed 42"
+  ],
+  "help.roll.arg.expression": "Нотация: '4d8+d12adv-3', 'd20', '4d6kh3', '4d6reroll1', '(2d6+3)*2'.",
+  "help.roll.arg.adv": "Преимущество (только для нотации 'd20').",
+  "help.roll.arg.dis": "Помеха (только для нотации 'd20').",
+  "help.roll.arg.mod": "Модификатор к результату.",
+  "help.roll.arg.seed": "Разовый seed (не влияет на RNG сессии).",
+
+  "help.check.summary": "Проверка против DC (d20 + модификатор).",
+  "help.check.examples": [
+    "dice check 15 --mod 5",
+    "dice check 12 --adv --mod 3"
+  ],
+  "help.check.arg.dc": "Сложность.",
+  "help.check.arg.adv": "Преимущество.",
+  "help.check.arg.dis": "Помеха.",
+  "help.check.arg.mod": "Модификатор навыка.",
+  "help.check.arg.seed": "Разовый seed.",
+
+  "help.save.summary": "Спасбросок против DC.",
+  "help.save.examples": [
+    "dice save 14 --mod 2",
+    "dice save 16 --dis"
+  ],
+  "help.save.arg.dc": "Сложность.",
+  "help.save.arg.adv": "Преимущество.",
+  "help.save.arg.dis": "Помеха.",
+  "help.save.arg.mod": "Модификатор спасброска.",
+  "help.save.arg.seed": "Разовый seed.",
+
+  "help.table.summary": "Бросок по пользовательской таблице из data/tables/<имя>.json.",
+  "help.table.examples": [
+    "dice table",
+    "dice table loot_forest",
+    "dice table loot_forest --seed 42"
+  ],
+  "help.table.arg.name": "Имя таблицы. Без аргумента — список таблиц.",
+  "help.table.arg.seed": "Разовый seed."
+}
