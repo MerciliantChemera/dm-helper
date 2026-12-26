@@ -1,0 +1,46 @@
+{
+  "help.summary": "Заметки ДМ: факты о существах/локациях, закреплённые напоминания.",
+
+  "help.add.summary": "Добавить заметку-факт.",
+  "help.add.examples": [
+    "note add player1 \"Ликанотропия крысы.\" --title \"Ликанотропия\" --pin",
+    "note add npc_vasya \"У Васи ключ от сундука в лесу.\" --title \"Ключ\" --pin"
+  ],
+  "help.add.arg.subject": "К кому относится: player1, npc_vasya, loc_forest_n, group, world.",
+  "help.add.arg.text": "Текст заметки.",
+  "help.add.arg.title": "Короткий заголовок.",
+  "help.add.arg.pin": "Сразу закрепить.",
+  "help.add.arg.tag": "Теги через запятую.",
+
+  "help.list.summary": "Показать заметки (все или по subject).",
+  "help.list.examples": ["note list", "note list player1", "note list --pinned"],
+  "help.list.arg.subject": "Фильтр по subject.",
+  "help.list.arg.pinned": "Только закреплённые.",
+
+  "help.show.summary": "Показать заметку по id.",
+  "help.show.arg.id": "id заметки.",
+
+  "help.pin.summary": "Закрепить заметку.",
+  "help.pin.arg.id": "id заметки.",
+
+  "help.unpin.summary": "Открепить заметку.",
+  "help.unpin.arg.id": "id заметки.",
+
+  "help.edit.summary": "Изменить текст/заголовок/теги заметки.",
+  "help.edit.arg.id": "id заметки.",
+  "help.edit.arg.text": "Новый текст.",
+  "help.edit.arg.title": "Новый заголовок.",
+  "help.edit.arg.tag": "Новые теги.",
+
+  "help.remove.summary": "Удалить заметку.",
+  "help.remove.arg.id": "id заметки.",
+
+  "help.find.summary": "Найти заметки по подстроке.",
+  "help.find.examples": ["note find сундук"],
+  "help.find.arg.query": "Запрос.",
+
+  "help.pins.summary": "Доска закреплённых заметок (группируется по subject).",
+  "help.pins.examples": ["pins", "pins --subject player1", "pins --flat"],
+  "help.pins.arg.subject": "Только по этому subject.",
+  "help.pins.arg.flat": "Плоская таблица вместо групп."
+}

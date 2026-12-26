@@ -1,0 +1,46 @@
+{
+  "help.summary": "DM facts: notes about creatures/locations, pinned reminders.",
+
+  "help.add.summary": "Add a fact.",
+  "help.add.examples": [
+    "note add player1 \"Wererat curse.\" --title \"Lycanthropy\" --pin",
+    "note add npc_vasya \"Vasya holds the key to the chest.\" --title \"Key\" --pin"
+  ],
+  "help.add.arg.subject": "Subject: player1, npc_vasya, loc_forest_n, group, world.",
+  "help.add.arg.text": "Fact text.",
+  "help.add.arg.title": "Short title.",
+  "help.add.arg.pin": "Pin immediately.",
+  "help.add.arg.tag": "Comma-separated tags.",
+
+  "help.list.summary": "List facts (all or by subject).",
+  "help.list.examples": ["note list", "note list player1", "note list --pinned"],
+  "help.list.arg.subject": "Filter by subject.",
+  "help.list.arg.pinned": "Pinned only.",
+
+  "help.show.summary": "Show a fact by id.",
+  "help.show.arg.id": "Fact id.",
+
+  "help.pin.summary": "Pin a fact.",
+  "help.pin.arg.id": "Fact id.",
+
+  "help.unpin.summary": "Unpin a fact.",
+  "help.unpin.arg.id": "Fact id.",
+
+  "help.edit.summary": "Edit text/title/tags of a fact.",
+  "help.edit.arg.id": "Fact id.",
+  "help.edit.arg.text": "New text.",
+  "help.edit.arg.title": "New title.",
+  "help.edit.arg.tag": "New tags.",
+
+  "help.remove.summary": "Delete a fact.",
+  "help.remove.arg.id": "Fact id.",
+
+  "help.find.summary": "Find facts by substring.",
+  "help.find.examples": ["note find chest"],
+  "help.find.arg.query": "Query string.",
+
+  "help.pins.summary": "Pinned facts board (grouped by subject).",
+  "help.pins.examples": ["pins", "pins --subject player1", "pins --flat"],
+  "help.pins.arg.subject": "Only this subject.",
+  "help.pins.arg.flat": "Flat table instead of grouping."
+}
