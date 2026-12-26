@@ -1,0 +1,125 @@
+{
+  "actions": [
+    {
+      "name": "start",
+      "args": [
+        {"name": "ids", "flag": "", "type": "str", "required": true},
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"},
+        {"name": "force", "flag": "--force", "type": "bool"},
+        {"name": "hp", "flag": "--hp", "type": "expr"},
+        {"name": "ac", "flag": "--ac", "type": "int"},
+        {"name": "init", "flag": "--init", "type": "int"},
+        {"name": "name", "flag": "--name", "type": "str"},
+        {"name": "type", "flag": "--type", "type": "str", "default": "enemy"}
+      ]
+    },
+    {
+      "name": "add",
+      "args": [
+        {"name": "id_creature", "flag": "", "type": "str", "required": true},
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"},
+        {"name": "name", "flag": "--name", "type": "str"},
+        {"name": "hp", "flag": "--hp", "type": "expr"},
+        {"name": "ac", "flag": "--ac", "type": "int"},
+        {"name": "init", "flag": "--init", "type": "int"},
+        {"name": "type", "flag": "--type", "type": "str", "default": "enemy"}
+      ]
+    },
+    {
+      "name": "edit",
+      "args": [
+        {"name": "targets", "flag": "", "type": "str", "required": true},
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"},
+        {"name": "hp", "flag": "--hp", "type": "expr"},
+        {"name": "max_hp", "flag": "--max-hp", "type": "expr"},
+        {"name": "temp_hp", "flag": "--temp-hp", "type": "int"},
+        {"name": "ac", "flag": "--ac", "type": "int"},
+        {"name": "init", "flag": "--init", "type": "int"},
+        {"name": "init_roll", "flag": "--init-roll", "type": "bool"},
+        {"name": "adv", "flag": "--adv", "type": "bool"},
+        {"name": "dis", "flag": "--dis", "type": "bool"},
+        {"name": "mod", "flag": "--mod", "type": "int", "default": 0},
+        {"name": "name", "flag": "--name", "type": "str"},
+        {"name": "type", "flag": "--type", "type": "str"}
+      ]
+    },
+    {
+      "name": "remove",
+      "args": [
+        {"name": "target", "flag": "", "type": "str", "required": true},
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+      ]
+    },
+    {
+      "name": "defeat",
+      "args": [
+        {"name": "target", "flag": "", "type": "str", "required": true},
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+      ]
+    },
+    {
+      "name": "damage",
+      "args": [
+        {"name": "target", "flag": "", "type": "str", "required": true},
+        {"name": "amount", "flag": "", "type": "int", "required": true},
+        {"name": "type", "flag": "--type", "type": "str"},
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+      ]
+    },
+    {
+      "name": "heal",
+      "args": [
+        {"name": "target", "flag": "", "type": "str", "required": true},
+        {"name": "amount", "flag": "", "type": "int", "required": true},
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+      ]
+    },
+    {
+      "name": "next",
+      "args": [
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+      ]
+    },
+    {
+      "name": "turn",
+      "args": [
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+      ]
+    },
+    {
+      "name": "condition",
+      "subactions": [
+        {
+          "name": "add",
+          "args": [
+            {"name": "target", "flag": "", "type": "str", "required": true},
+            {"name": "cond", "flag": "", "type": "str", "required": true},
+            {"name": "duration", "flag": "--duration", "type": "int"},
+            {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+          ]
+        },
+        {
+          "name": "remove",
+          "args": [
+            {"name": "target", "flag": "", "type": "str", "required": true},
+            {"name": "cond", "flag": "", "type": "str", "required": true},
+            {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "args": [
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"}
+      ]
+    },
+    {
+      "name": "end",
+      "args": [
+        {"name": "id", "flag": "--id", "type": "str", "default": "battle"},
+        {"name": "no_sync", "flag": "--no-sync", "type": "bool"}
+      ]
+    }
+  ]
+}
