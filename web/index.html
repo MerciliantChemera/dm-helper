@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>DM Helper</title>
+    <link rel="stylesheet" href="web/style.css">
+    <script src="web/script.js" defer></script>
+  </head>
+  <body>
+    <div id="layout">
+      <div id="header">
+        <span class="title">DM Helper</span>
+        <span class="status" id="status">connecting…</span>
+      </div>
+      <div id="view"></div>
+      <div id="log"></div>
+      <div id="quickbar">
+        <button data-cmd="clear" aria-label="Очистка">
+            <img src="web/img/clear.png" alt="" class="btn-icon">
+        </button>
+        <button data-cmd="battle status" aria-label="Статус сражения">
+            <img src="web/img/battle-status.png" alt="" class="btn-icon">
+        </button>
+        <button data-cmd="pins" aria-label="Заметки">
+            <img src="web/img/pins.png" alt="" class="btn-icon">
+        </button>
+        <button data-cmd="dice roll d20" aria-label="Бросок d20">
+            <img src="web/img/d20.png" alt="" class="btn-icon">
+        </button>
+        <button data-cmd="group list" aria-label="Группы">
+            <img src="web/img/groups.png" alt="" class="btn-icon">
+            Группы
+        </button>
+        <button data-cmd="creature list" aria-label="Персонажи">
+            <img src="web/img/creatures.png" alt="" class="btn-icon">
+            Персонажи
+        </button>
+        <button data-cmd="creature list --bestiary" aria-label="Бестиарий">
+            <img src="web/img/bestiary.png" alt="" class="btn-icon">
+            Бестиарий
+        </button>
+    </div>
+      <div id="inputrow">
+          <input id="input" autocomplete="off" autocapitalize="off" placeholder="> команда (help — список)" />
+          <button id="send">→</button>
+      </div>
+    </div>
+  </body>
+</html>
