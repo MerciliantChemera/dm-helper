@@ -1,0 +1,67 @@
+{
+  "actions": [
+    {
+      "name": "add",
+      "args": [
+        {"name": "subject", "flag": "", "type": "str", "required": true},
+        {"name": "text", "flag": "", "type": "str", "required": true},
+        {"name": "title", "flag": "--title", "type": "str", "default": ""},
+        {"name": "pin", "flag": "--pin", "type": "bool"},
+        {"name": "tag", "flag": "--tag", "type": "str"}
+      ]
+    },
+    {
+      "name": "list",
+      "args": [
+        {"name": "subject", "flag": "", "type": "str"},
+        {"name": "pinned", "flag": "--pinned", "type": "bool"}
+      ]
+    },
+    {
+      "name": "show",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true}
+      ]
+    },
+    {
+      "name": "pin",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true}
+      ]
+    },
+    {
+      "name": "unpin",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true}
+      ]
+    },
+    {
+      "name": "edit",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "text", "flag": "", "type": "str", "required": true},
+        {"name": "title", "flag": "--title", "type": "str"},
+        {"name": "tag", "flag": "--tag", "type": "str"}
+      ]
+    },
+    {
+      "name": "remove",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true}
+      ]
+    },
+    {
+      "name": "find",
+      "args": [
+        {"name": "query", "flag": "", "type": "str", "required": true}
+      ]
+    },
+    {
+      "name": "pins",
+      "args": [
+        {"name": "subject", "flag": "--subject", "type": "str"},
+        {"name": "flat", "flag": "--flat", "type": "bool"}
+      ]
+    }
+  ]
+}
