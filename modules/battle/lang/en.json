@@ -1,0 +1,100 @@
+{
+  "help.summary": "Battle management: initiative, HP, conditions, turns.",
+
+  "help.start.summary": "Start a battle. Args are creature ids (with optional :init). Flags apply to all added.",
+  "help.start.examples": [
+    "battle start player1 player2 skeleton",
+    "battle start player1:15 goblin --hp 40+2d12 --ac 12",
+    "battle start @goblin_pack"
+  ],
+  "help.start.arg.ids": "One or more ids. Format: id, id:init, 3*id, @group, 2*group.",
+  "help.start.arg.id": "Battle file id (default 'battle').",
+  "help.start.arg.force": "Overwrite existing battle.",
+  "help.start.arg.hp": "HP: number or expression (applied to all if set).",
+  "help.start.arg.ac": "AC override.",
+  "help.start.arg.init": "Initiative (for tokens without :init).",
+  "help.start.arg.name": "Display name.",
+  "help.start.arg.type": "enemy|ally|player.",
+
+  "help.add.summary": "Add a creature to the battle. Stats: flags → file → defaults.",
+  "help.add.examples": [
+    "battle add wolf --hp 40+4d6 --ac 13 --name \"Grey Wolf\"",
+    "battle add goblin --init 15",
+    "battle add @goblin_pack"
+  ],
+  "help.add.arg.id_creature": "Creature id (or @group / N*name / name:init).",
+  "help.add.arg.id": "Battle file id.",
+  "help.add.arg.name": "Display name.",
+  "help.add.arg.hp": "HP: number or expression (40+4d6).",
+  "help.add.arg.ac": "AC.",
+  "help.add.arg.init": "Initiative (explicit value, otherwise d20).",
+  "help.add.arg.type": "enemy|ally|player.",
+
+  "help.edit.summary": "Edit battle stats (or show them without flags). Targets: id, name, 3*goblin, goblin*, enemy/ally/player, all, @group.",
+  "help.edit.examples": [
+    "battle edit goblin",
+    "battle edit goblin* --hp 1",
+    "battle edit enemy --temp-hp 0",
+    "battle edit @goblin_pack --ac 12",
+    "battle edit goblin_2 --init-roll --adv --mod 2",
+    "battle edit player1 player2 --hp 20"
+  ],
+  "help.edit.arg.targets": "One or more targets: id/name, id pattern (goblin*), enemy|ally|player, all, @group.",
+  "help.edit.arg.id": "Battle file id.",
+  "help.edit.arg.hp": "Set current HP (0..max_hp; if above max — max_hp raised).",
+  "help.edit.arg.max_hp": "Set max HP.",
+  "help.edit.arg.temp_hp": "Set temp HP.",
+  "help.edit.arg.ac": "Set AC.",
+  "help.edit.arg.init": "Set initiative (number).",
+  "help.edit.arg.init_roll": "Reroll initiative (d20 + --mod; --adv/--dis).",
+  "help.edit.arg.adv": "Advantage for --init-roll.",
+  "help.edit.arg.dis": "Disadvantage for --init-roll.",
+  "help.edit.arg.mod": "Modifier for --init-roll.",
+  "help.edit.arg.name": "Rename.",
+  "help.edit.arg.type": "Change type: enemy|ally|player.",
+
+  "help.remove.summary": "Remove a creature from the battle.",
+  "help.remove.arg.target": "Target id or name.",
+  "help.remove.arg.id": "Battle file id.",
+
+  "help.defeat.summary": "Mark a creature as defeated (HP=0, kept in list).",
+  "help.defeat.arg.target": "Target id or name.",
+  "help.defeat.arg.id": "Battle file id.",
+
+  "help.damage.summary": "Apply damage. Temp HP absorbs first.",
+  "help.damage.arg.target": "Target id or name.",
+  "help.damage.arg.amount": "Damage amount.",
+  "help.damage.arg.type": "Damage type (fire, slashing, ...).",
+  "help.damage.arg.id": "Battle file id.",
+
+  "help.heal.summary": "Heal (capped at max_hp).",
+  "help.heal.arg.target": "Target id or name.",
+  "help.heal.arg.amount": "Heal amount.",
+  "help.heal.arg.id": "Battle file id.",
+
+  "help.next.summary": "Advance to the next turn. Skips defeated.",
+  "help.next.arg.id": "Battle file id.",
+
+  "help.turn.summary": "Whose turn it is now.",
+  "help.turn.arg.id": "Battle file id.",
+
+  "help.condition.summary": "Condition management: add | remove.",
+  "help.condition.add.summary": "Add a condition to a creature.",
+  "help.condition.add.examples": ["battle condition add skeleton poisoned --duration 3"],
+  "help.condition.add.arg.target": "Target id or name.",
+  "help.condition.add.arg.cond": "Condition name.",
+  "help.condition.add.arg.duration": "Duration in rounds.",
+  "help.condition.add.arg.id": "Battle file id.",
+  "help.condition.remove.summary": "Remove a condition.",
+  "help.condition.remove.examples": ["battle condition remove skeleton poisoned"],
+  "help.condition.remove.arg.target": "Target id or name.",
+  "help.condition.remove.arg.cond": "Condition name.",
+  "help.condition.remove.arg.id": "Battle file id.",
+
+  "help.status.summary": "Show battle status (table).",
+  "help.status.arg.id": "Battle file id.",
+
+  "help.end.summary": "End battle, save HP of all player/character, delete battle file.",
+  "help.end.arg.id": "Battle file id.",
+  "help.end.arg.no_sync": "Do not sync HP to files."
+}

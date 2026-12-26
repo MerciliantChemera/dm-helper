@@ -1,0 +1,100 @@
+{
+  "help.summary": "Управление сражениями: инициатива, HP, состояния, ходы.",
+
+  "help.start.summary": "Начать сражение. Аргументы — id существ (можно с :init). Флаги применяются ко всем добавленным.",
+  "help.start.examples": [
+    "battle start player1 player2 skeleton",
+    "battle start player1:15 goblin --hp 40+2d12 --ac 12",
+    "battle start @goblin_pack"
+  ],
+  "help.start.arg.ids": "Одно или несколько имён существ. Формат: id, id:init, 3*id, @group, 2*group.",
+  "help.start.arg.id": "id файла боя (по умолчанию 'battle').",
+  "help.start.arg.force": "Перезаписать существующее сражение.",
+  "help.start.arg.hp": "HP: число или выражение (применяется ко всем, если указан).",
+  "help.start.arg.ac": "КД (переопределяет статы).",
+  "help.start.arg.init": "Инициатива (для токенов без :init).",
+  "help.start.arg.name": "Отображаемое имя.",
+  "help.start.arg.type": "enemy|ally|player.",
+
+  "help.add.summary": "Добавить существо в бой. Статы: --hp/--ac/--name → файл → дефолты.",
+  "help.add.examples": [
+    "battle add wolf --hp 40+4d6 --ac 13 --name \"Серый Волк\"",
+    "battle add goblin --init 15",
+    "battle add @goblin_pack"
+  ],
+  "help.add.arg.id_creature": "id существа (или @group / N*name / name:init).",
+  "help.add.arg.id": "id файла боя.",
+  "help.add.arg.name": "Отображаемое имя.",
+  "help.add.arg.hp": "HP: число или выражение (40+4d6).",
+  "help.add.arg.ac": "КД.",
+  "help.add.arg.init": "Инициатива (явное значение, иначе d20).",
+  "help.add.arg.type": "enemy|ally|player.",
+
+  "help.edit.summary": "Изменить статы существ в бою (или показать их без флагов). Цели: id, name, 3*goblin, goblin*, enemy/ally/player, all, @group.",
+  "help.edit.examples": [
+    "battle edit goblin",
+    "battle edit goblin* --hp 1",
+    "battle edit enemy --temp-hp 0",
+    "battle edit @goblin_pack --ac 12",
+    "battle edit goblin_2 --init-roll --adv --mod 2",
+    "battle edit player1 player2 --hp 20"
+  ],
+  "help.edit.arg.targets": "Одна или несколько целей: id/name, шаблон id (goblin*), enemy|ally|player, all, @group.",
+  "help.edit.arg.id": "id файла боя.",
+  "help.edit.arg.hp": "Установить текущее HP (0..max_hp; если больше max — поднимет max_hp).",
+  "help.edit.arg.max_hp": "Установить максимальное HP.",
+  "help.edit.arg.temp_hp": "Установить временные HP.",
+  "help.edit.arg.ac": "Установить КД.",
+  "help.edit.arg.init": "Установить инициативу (число).",
+  "help.edit.arg.init_roll": "Перебросить инициативу (d20 + --mod; --adv/--dis).",
+  "help.edit.arg.adv": "Преимущество при --init-roll.",
+  "help.edit.arg.dis": "Помеха при --init-roll.",
+  "help.edit.arg.mod": "Модификатор при --init-roll.",
+  "help.edit.arg.name": "Переименовать.",
+  "help.edit.arg.type": "Сменить тип: enemy|ally|player.",
+
+  "help.remove.summary": "Убрать существо из боя.",
+  "help.remove.arg.target": "id или имя цели.",
+  "help.remove.arg.id": "id файла боя.",
+
+  "help.defeat.summary": "Пометить существо побеждённым (HP=0, без удаления).",
+  "help.defeat.arg.target": "id или имя цели.",
+  "help.defeat.arg.id": "id файла боя.",
+
+  "help.damage.summary": "Нанести урон. Сначала списываются временные HP.",
+  "help.damage.arg.target": "id или имя цели.",
+  "help.damage.arg.amount": "Количество урона.",
+  "help.damage.arg.type": "Тип урона (fire, slashing, ...).",
+  "help.damage.arg.id": "id файла боя.",
+
+  "help.heal.summary": "Лечение (не выше max_hp).",
+  "help.heal.arg.target": "id или имя цели.",
+  "help.heal.arg.amount": "Количество лечения.",
+  "help.heal.arg.id": "id файла боя.",
+
+  "help.next.summary": "Следующий ход. Пропускает побеждённых.",
+  "help.next.arg.id": "id файла боя.",
+
+  "help.turn.summary": "Чей сейчас ход.",
+  "help.turn.arg.id": "id файла боя.",
+
+  "help.condition.summary": "Управление состояниями существ: add | remove.",
+  "help.condition.add.summary": "Добавить состояние существу.",
+  "help.condition.add.examples": ["battle condition add skeleton poisoned --duration 3"],
+  "help.condition.add.arg.target": "id или имя цели.",
+  "help.condition.add.arg.cond": "Название состояния.",
+  "help.condition.add.arg.duration": "Длительность в раундах.",
+  "help.condition.add.arg.id": "id файла боя.",
+  "help.condition.remove.summary": "Убрать состояние.",
+  "help.condition.remove.examples": ["battle condition remove skeleton poisoned"],
+  "help.condition.remove.arg.target": "id или имя цели.",
+  "help.condition.remove.arg.cond": "Название состояния.",
+  "help.condition.remove.arg.id": "id файла боя.",
+
+  "help.status.summary": "Показать статус сражения (таблица).",
+  "help.status.arg.id": "id файла боя.",
+
+  "help.end.summary": "Завершить сражение, сохранить HP всем player/character, удалить файл боя.",
+  "help.end.arg.id": "id файла боя.",
+  "help.end.arg.no_sync": "Не синхронизировать HP в файлы."
+}
