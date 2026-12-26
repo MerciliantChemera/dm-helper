@@ -1,0 +1,167 @@
+{
+  "actions": [
+    {
+      "name": "add",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "name", "flag": "--name", "type": "str"},
+        {"name": "hp", "flag": "--hp", "type": "expr"},
+        {"name": "temp_hp", "flag": "--temp-hp", "type": "int", "default": 0},
+        {"name": "ac", "flag": "--ac", "type": "int"},
+        {"name": "init_mod", "flag": "--init-mod", "type": "int", "default": 0},
+        {"name": "type", "flag": "--type", "type": "str", "default": "enemy"},
+        {"name": "from_bestiary", "flag": "--from-bestiary", "type": "str"},
+        {"name": "creature_type", "flag": "--creature-type", "type": "str"},
+        {"name": "cr", "flag": "--cr", "type": "str"},
+        {"name": "size", "flag": "--size", "type": "str"},
+        {"name": "terrain", "flag": "--terrain", "type": "list"},
+        {"name": "terrains", "flag": "--terrains", "type": "str"},
+        {"name": "terrain_rm", "flag": "--terrain-rm", "type": "list"},
+        {"name": "source", "flag": "--source", "type": "str"},
+        {"name": "description", "flag": "--description", "type": "str"},
+        {"name": "notes", "flag": "--notes", "type": "str"},
+        {"name": "tag", "flag": "--tag", "type": "list"},
+        {"name": "tags", "flag": "--tags", "type": "str"},
+        {"name": "tag_rm", "flag": "--tag-rm", "type": "list"},
+        {"name": "skill", "flag": "--skill", "type": "list"},
+        {"name": "skills", "flag": "--skills", "type": "list"},
+        {"name": "skill_rm", "flag": "--skill-rm", "type": "list"},
+        {"name": "bestiary", "flag": "--bestiary", "type": "bool"},
+        {"name": "force", "flag": "--force", "type": "bool"}
+      ]
+    },
+    {
+      "name": "show",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+      ]
+    },
+    {
+      "name": "edit",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "name", "flag": "--name", "type": "str"},
+        {"name": "hp", "flag": "--hp", "type": "expr"},
+        {"name": "ac", "flag": "--ac", "type": "int"},
+        {"name": "init_mod", "flag": "--init-mod", "type": "int"},
+        {"name": "type", "flag": "--type", "type": "str"},
+        {"name": "creature_type", "flag": "--creature-type", "type": "str"},
+        {"name": "cr", "flag": "--cr", "type": "str"},
+        {"name": "size", "flag": "--size", "type": "str"},
+        {"name": "terrain", "flag": "--terrain", "type": "list"},
+        {"name": "terrains", "flag": "--terrains", "type": "str"},
+        {"name": "terrain_rm", "flag": "--terrain-rm", "type": "list"},
+        {"name": "source", "flag": "--source", "type": "str"},
+        {"name": "description", "flag": "--description", "type": "str"},
+        {"name": "notes", "flag": "--notes", "type": "str"},
+        {"name": "tag", "flag": "--tag", "type": "list"},
+        {"name": "tags", "flag": "--tags", "type": "str"},
+        {"name": "tag_rm", "flag": "--tag-rm", "type": "list"},
+        {"name": "skill", "flag": "--skill", "type": "list"},
+        {"name": "skills", "flag": "--skills", "type": "list"},
+        {"name": "skill_rm", "flag": "--skill-rm", "type": "list"},
+        {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+      ]
+    },
+    {
+      "name": "remove",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "bestiary", "flag": "--bestiary", "type": "bool"},
+        {"name": "confirm", "flag": "--confirm", "type": "bool"}
+      ]
+    },
+    {
+      "name": "list",
+      "args": [
+        {"name": "bestiary", "flag": "--bestiary", "type": "bool"},
+        {"name": "limit", "flag": "--limit", "type": "int"},
+        {"name": "offset", "flag": "--offset", "type": "int", "default": 0},
+        {"name": "all", "flag": "--all", "type": "bool"},
+        {"name": "count", "flag": "--count", "type": "bool"},
+        {"name": "json", "flag": "--json", "type": "bool"}
+      ]
+    },
+    {
+      "name": "skill",
+      "subactions": [
+        {
+          "name": "add",
+          "args": [
+            {"name": "id", "flag": "", "type": "str", "required": true},
+            {"name": "skill_kv", "flag": "", "type": "str", "required": true},
+            {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+          ]
+        },
+        {
+          "name": "edit",
+          "args": [
+            {"name": "id", "flag": "", "type": "str", "required": true},
+            {"name": "skill_name", "flag": "", "type": "str", "required": true},
+            {"name": "changes", "flag": "", "type": "str", "required": true},
+            {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+          ]
+        },
+        {
+          "name": "remove",
+          "args": [
+            {"name": "id", "flag": "", "type": "str", "required": true},
+            {"name": "skill_name", "flag": "", "type": "str", "required": true},
+            {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+          ]
+        },
+        {
+          "name": "list",
+          "args": [
+            {"name": "id", "flag": "", "type": "str", "required": true},
+            {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+          ]
+        },
+        {
+          "name": "reset",
+          "args": [
+            {"name": "id", "flag": "", "type": "str", "required": true},
+            {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tag",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "tag", "flag": "", "type": "str", "required": true},
+        {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+      ]
+    },
+    {
+      "name": "untag",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "tag", "flag": "", "type": "str", "required": true},
+        {"name": "bestiary", "flag": "--bestiary", "type": "bool"}
+      ]
+    },
+    {
+      "name": "link",
+      "args": [
+        {"name": "character_id", "flag": "", "type": "str", "required": true},
+        {"name": "bestiary_id", "flag": "", "type": "str", "required": true}
+      ]
+    },
+    {
+      "name": "unlink",
+      "args": [
+        {"name": "character_id", "flag": "", "type": "str", "required": true}
+      ]
+    },
+    {
+      "name": "reroll-hp",
+      "args": [
+        {"name": "id", "flag": "", "type": "str", "required": true},
+        {"name": "keep_ratio", "flag": "--keep-ratio", "type": "bool"}
+      ]
+    }
+  ]
+}
