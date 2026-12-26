@@ -1,0 +1,41 @@
+{
+  "actions": [
+    {
+      "name": "roll",
+      "args": [
+        {"name": "expression", "flag": "", "type": "str", "required": true},
+        {"name": "adv", "flag": "--adv", "type": "bool"},
+        {"name": "dis", "flag": "--dis", "type": "bool"},
+        {"name": "mod", "flag": "--mod", "type": "int", "default": 0},
+        {"name": "seed", "flag": "--seed", "type": "int"}
+      ]
+    },
+    {
+      "name": "check",
+      "args": [
+        {"name": "dc", "flag": "", "type": "int", "required": true},
+        {"name": "adv", "flag": "--adv", "type": "bool"},
+        {"name": "dis", "flag": "--dis", "type": "bool"},
+        {"name": "mod", "flag": "--mod", "type": "int", "default": 0},
+        {"name": "seed", "flag": "--seed", "type": "int"}
+      ]
+    },
+    {
+      "name": "save",
+      "args": [
+        {"name": "dc", "flag": "", "type": "int", "required": true},
+        {"name": "adv", "flag": "--adv", "type": "bool"},
+        {"name": "dis", "flag": "--dis", "type": "bool"},
+        {"name": "mod", "flag": "--mod", "type": "int", "default": 0},
+        {"name": "seed", "flag": "--seed", "type": "int"}
+      ]
+    },
+    {
+      "name": "table",
+      "args": [
+        {"name": "name", "flag": "", "type": "str"},
+        {"name": "seed", "flag": "--seed", "type": "int"}
+      ]
+    }
+  ]
+}
